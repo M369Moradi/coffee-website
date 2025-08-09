@@ -1,0 +1,244 @@
+header{
+    background-color: #e6ccb2;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+}
+h1{
+    margin: auto;
+    font-size: 2.5em;
+    font-weight: bold;
+    color: #000;
+}
+.button{
+    font-size: 1.5em;
+    display: flex;
+    color: #000;
+    gap: 15px;
+}
+.space-left{
+    width: 50px;
+}
+.menu{
+    background-color: #b08968;
+    display: flex;
+    justify-content: center;
+    padding: 0.5em ;
+    gap: 2em;
+}
+.menu a{
+    font-size: 1.2em;
+    color: #000;
+    text-decoration: none;
+}
+.product-page{
+    background-color: #fdf0d5;
+    padding: 40px 20px;
+}
+.product-main {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    align-items: center;
+    gap: 30px;
+    direction: rtl;
+    text-align: right;
+}
+.product-price{
+    width: 150px;
+    text-align: center;
+    font-size: 1.5em;
+    font-weight: bold;
+    color: #000;
+}
+.product-image{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.product-title{
+    background-color: #e6ccb2;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    border-radius: 0% 0% 10% 10%;
+    padding: 20px 30px;
+    width: 200px;
+    margin-top: -405px;
+    margin-right: 100px;
+}
+.product-title img{
+    width: 80px;
+    height: 80px;
+    margin-top: 10px;
+}
+.product-title h2{
+    color: #000;
+    font-size: 2em;
+    margin: 0;
+    font-weight: bold;
+}
+.roast{
+    font-size: 1.2em;
+    margin-top: 10px;
+    font-weight: bold;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background-color: #fff;
+    display: flex;
+    align-items: center;
+    border: 3px solid #000;
+    justify-content: center;
+    font-weight: bold;
+
+}
+.roast-level{
+    font-size: 1em;
+    color: #000;
+    margin-top: 5px;
+}
+.info{
+    max-width: 600px;
+    margin: auto;
+    font-size: 1.2em;
+    color: #000;
+    padding-top: 20px;
+    text-align: center;
+    font-family: 'Estedad', sans-serif;
+}
+.card {
+    background-color: #fed9b7;
+    border-radius: 10px;
+    padding: 30px;
+    max-width: 200px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+.card .size {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    direction: ltr;
+    text-align: left;
+    margin-right: 5px;
+  }
+  
+.card .size label {
+    background-color: #fff;
+    padding: 8px;
+    border: 1px solid #000;
+    border-radius: 5px;
+    cursor: pointer;
+    flex-direction: row;
+  }
+.size input[type="radio"]{
+    display: none;
+}
+.size input[type="radio"]:checked + label{
+    background-color: #000;
+    color: aliceblue;
+    border: 1px solid #f4f3f0;
+
+}
+.grind{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+.text-grind{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    direction: ltr;
+    text-align: left;
+    margin-left: -53px;
+}
+.card select {
+    padding: 6px;
+    border-radius: 5px;
+    border: 1px solid #000;
+  }
+.product-brewing{
+    background-color: #fdf0d5;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+}
+.line2{
+    display: flex;
+    justify-content: center;
+    background-color: #fed9b7;
+    min-width: 700px;
+    border-radius: 3%;
+}
+.brewing-content{
+    font-family: 'Estedad', sans-serif;
+    font-size: 1.2em;
+    color: #000;
+    line-height: 1.6;
+    margin:30px;
+    background-color: #fed9b7;
+    max-width: 700px;
+    border-radius: 3%;
+}
+.line2 > div{
+    flex: 1;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-top: 2px dashed #000;
+    border-right: 2px dashed #000;
+}
+
+.line2 h2{
+    font-size: 1.4em;
+    margin-bottom: 10px;
+}
+.line2 img{
+    width: 50px;
+    height: 50px;
+    margin-top: 20px;
+}
+.line2 pre{
+    font-family: 'Estedad', sans-serif;
+    font-size: 1em;
+    color: #000;
+    text-align: center;
+}
+
+.line2 .dwell{
+    border-right: none ;
+}
+@media (max-width: 600px){
+    h1{
+        font-size: 1.5em;
+    }
+    .button{
+        font-size: 0.8em;
+    }
+    .menu a{
+        font-size: 1em;
+    }
+    .info{
+        font-size: 0.8em;
+        margin-left: 20px;
+        margin-right: 20px;
+    }
+    .product-brewing{
+        zoom:0.5;
+    }
+    .product-main{
+        zoom: 0.7;
+        display: flex;
+        flex-direction: column;
+        height: 700px;
+        margin-top: 347px;
+    }
+    .product-title{
+        margin-left: 100px;
+    }
+}
